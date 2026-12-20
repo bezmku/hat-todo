@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "hat.todo",
+  "name": "Todo Reminder",
+  "version": "1.0.0",
+  "author": "hat",
+  "license": "MIT",
+  "description": "A draggable todo card with preferred times, deadlines, reminders, lifelong goals, and a calendar. It shows on empty workspaces.",
+  "kinds": ["service", "bar-widget"],
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Todo Reminder",
+    "description": "Pending task count; click to show or hide the todo card",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
